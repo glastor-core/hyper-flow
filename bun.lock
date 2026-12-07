@@ -7,7 +7,7 @@
       "dependencies": {
         "@hono/zod-openapi": "^1.6.3",
         "@libsql/client": "^0.18.0",
-        "@scalar/hono-api-reference": "^0.12.26",
+        "@scalar/hono-api-reference": "^0.12.29",
         "drizzle-orm": "^0.45.4",
         "hono": "^4.13.23",
         "zod": "^4.6.7",
@@ -112,15 +112,15 @@
 
     "@neon-rs/load": ["@neon-rs/load@0.0.4", "", {}, "sha512-kTPhdZyTQxB+2wpiRcFWrDcejc4JI6tkPuS7UZCG4l6Zvc5kU/gGQ/ozvHTh1XR5tS+UlfAfGuPajjzQjCiHCw=="],
 
-    "@scalar/client-side-rendering": ["@scalar/client-side-rendering@0.4.25", "", { "dependencies": { "@scalar/helpers": "0.20.1", "@scalar/schemas": "0.21.0", "@scalar/types": "0.33.0", "@scalar/validation": "0.6.9" } }, "sha512-KVdzrPswoq5tstjqLkqwotYrvNwP5wJke3RYVxZcssE7Z7OgHsddcHnkMfIJXugNfPfJYGxb/GsmzUIm+2vhnQ=="],
+    "@scalar/client-side-rendering": ["@scalar/client-side-rendering@0.4.28", "", { "dependencies": { "@scalar/helpers": "0.21.1", "@scalar/schemas": "0.22.2", "@scalar/types": "0.34.2", "@scalar/validation": "0.6.9" } }, "sha512-9ARwNLtOsF+FXfyMCaegV43CibNp8qfpMSMv9Bb6js63ROhDwykizJ1DUfExRGoL1u4UtUf91wpwW1H5QXA6nA=="],
 
-    "@scalar/helpers": ["@scalar/helpers@0.20.1", "", {}, "sha512-5Tgfrn5+zqaa/AQy9qiys2s1wvvnGisAvF0eKpszjLnm9trtyUu4PXxlFfpdni8ACLIP+RsS2Gu898DNa93FdA=="],
+    "@scalar/helpers": ["@scalar/helpers@0.21.1", "", {}, "sha512-VrrDzr0hqZbz7MYwCCY98qPb4vYOFVborqqwmyFhtSpM7ETGLzIbyNFCYr9rk8bQvbov0FotiYXgfUBASduGog=="],
 
-    "@scalar/hono-api-reference": ["@scalar/hono-api-reference@0.12.26", "", { "dependencies": { "@scalar/client-side-rendering": "0.4.25" }, "peerDependencies": { "hono": "^4.12.5" } }, "sha512-pgpeF78jW55ZUtjjVkfYwWbJOYje48LiQlGOeXGe2CYo8iq9HICJSwyCSUrFnYUzHC5QnuVNXF6kzVg8f7COQg=="],
+    "@scalar/hono-api-reference": ["@scalar/hono-api-reference@0.12.29", "", { "dependencies": { "@scalar/client-side-rendering": "0.4.28" }, "peerDependencies": { "hono": "^4.12.5" } }, "sha512-bLN1yN3PNsJyeJVWTCgQ4MHyK7N8Ka61SPQvV/C1wMRh5orowJYdTUSFcIs9eCIKxY0z615RuMH/3p0KzFZDhg=="],
 
-    "@scalar/schemas": ["@scalar/schemas@0.21.0", "", { "dependencies": { "@scalar/helpers": "0.20.1", "@scalar/types": "0.33.0", "@scalar/validation": "0.6.9" } }, "sha512-Qx6xyETewKTbptSDu8a59dgjGnFcXevyXLanp5+r4BEWnLmUrboJNOAe72ZJcuzVpnxX1h5wtC8IeG1P/XN8HA=="],
+    "@scalar/schemas": ["@scalar/schemas@0.22.2", "", { "dependencies": { "@scalar/helpers": "0.21.1", "@scalar/types": "0.34.2", "@scalar/validation": "0.6.9" } }, "sha512-LWGO/SIpQU5dp+axKRmwvPvGQy1fctiV2JGljnCo+0O86ccKTNcbr6R4atv4VdsR2LLsoNA2HjCcuDmh/KQDGw=="],
 
-    "@scalar/types": ["@scalar/types@0.33.0", "", { "dependencies": { "@scalar/helpers": "0.20.1", "nanoid": "^6.0.2", "type-fest": "^5.10.0", "zod": "^4.6.7" } }, "sha512-KpNe/hnNj4R188FYjRCjiV7bDim9x22QVOjwlimQG5A2fWhnyI5wsTO5Ako+zJrDFgX0lf5BpZzuYT7LnsK8HA=="],
+    "@scalar/types": ["@scalar/types@0.34.2", "", { "dependencies": { "@scalar/helpers": "0.21.1", "nanoid": "^6.0.2", "type-fest": "^5.10.0", "zod": "^4.6.7" } }, "sha512-8dLigkQbwngZzClqP7RJngjeF/MpXjqfj/8Cfs3WJClJZcKC1dS1Dq4t00ZRLX5zmSRGAp/DZq9qH5wvVwENgQ=="],
 
     "@scalar/validation": ["@scalar/validation@0.6.9", "", {}, "sha512-ep4aZE96geACbUjIyx+jr7QCouCs4FUZjVnHrDPYqGQX93LeVyy0K93dtDkb0IDEqyC3iSNF2t0SUhCR2KcQdw=="],
 
